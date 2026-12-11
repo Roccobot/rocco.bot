@@ -1,27 +1,18 @@
-# Rules.md: regole del progetto Roccobot.me (repo `Roccobot/rocco.bot`)
+# Rules.md: le regole di rocco.bot vivono in One AI Memory
 
-> **Cos'è questo file.** Il testo completo delle regole del sito nuovo di **Roccobot.me**. Vale
-> per **tutti gli agenti**: il nucleo, cioè ogni regola in una riga, vive in `AGENTS.md`, e
-> questo file ne dà il perché. Nessun agente lo carica da sé: si legge per intero prima di
-> lavorare su una cosa di cui parla. Le regole trasversali vivono nell'hub
-> `Roccobot/roccobot.github.io` (`AGENTS.md` e `Rules.md`), quelle universali in
-> `rules/Roccobot.md` di `Roccobot/tools`.
+> **Cos'è questo file.** Un rimando: dal 2026-12-11 (fase F della migrazione, card
+> `Sgombero`) le regole di questo progetto vivono solo in One AI Memory (OAM), e qui
+> restano i titoli delle sezioni, perché i rimandi `Rules.md § '...'` di codice e
+> documenti trovino ancora la loro sezione. Sotto ogni titolo c'è la nota di OAM che
+> ne contiene il testo, da leggere con `memory_read`. Le regole si modificano solo in
+> OAM (`Core.md` § '🧭 Avvio obbligatorio (One AI Memory)', `Scrittura-01`).
+>
+> Indice in OAM: [`regole-di-progetto/rocco.bot/rules.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/rocco.bot/rules.md).
 
 ## 🧭 Che cos'è
 
-- **Il sito-portfolio di Rocco**, oggi su Squarespace, da rifare da zero (card
-  [Atelier](https://trello.com/c/xmk8kCjp)). Il sito di Squarespace non si ritocca.
-- **Le scelte sono nella mappa `Bussola`** (card [Bussola](https://trello.com/c/h34ovRyG), completa
-  dal 2026-11-08): pagine su GitHub Pages da questo repo; foto e video, nelle versioni per il Web,
-  su Cloudflare R2; i DNS di `roccobot.me` su Cloudflare, e il dominio trasferito a OVHcloud solo
-  come registrar, per ultimo. Gli originali li fornisce Rocco.
-- **Il repo è nato il 2026-11-08** ed è pubblico. Oggi contiene i soli file di base (regole, hook
-  di git, il controllo `rules-check`): la costruzione comincia con la sessione titolare, che porta
-  qui anche la mappa.
+In OAM: [`regole-di-progetto/rocco.bot/rules.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/rocco.bot/rules.md).
 
 ## 🌿 Ramo e versione
 
-- **Ramo principale `main`.**
-- **Versione e sonda di pubblicazione non esistono ancora**: si scelgono con la prima pagina,
-  SlimVer di serie con una fonte sola visibile nel sito, e si scrivono qui e nel nucleo di
-  `AGENTS.md`.
+In OAM: [`regole-di-progetto/rocco.bot/rules.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/rocco.bot/rules.md).

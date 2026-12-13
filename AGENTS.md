@@ -1,12 +1,9 @@
 # AGENTS.md: le regole di `Roccobot/rocco.bot`
 
 > **Cos'è questo file.** Quello che ogni agente legge all'avvio in questo repo: Codex lo legge
-> da sé, Claude Code lo importa da `CLAUDE.md`. Contiene due blocchi: il
-> **nucleo universale**, copiato da `rules/Core.md` di `Roccobot/tools` e da modificare solo là,
-> e il **nucleo del repo**, cioè le sue regole in una riga col rimando a `Rules.md`, che ne dà il
-> testo completo e il perché.
-> ⚠️ **`Rules.md` non si carica da sé, su nessuna piattaforma**: si legge per intero prima di
-> lavorare su una cosa di cui parla, e le righe qui sotto dicono in quale sezione.
+> da sé, Claude Code lo importa da `CLAUDE.md`. Il blocco fra `core:begin` e `core:end` è il
+> nucleo universale, copiato da `rules/Core.md` di `Roccobot/tools`; sotto c'è la parte di questo
+> repo.
 
 <!-- core:begin (generated from rules/Core.md: edit there, never here) -->
 
@@ -104,9 +101,12 @@ Un file più specifico vince **dove parla**, e il suo silenzio non è una deroga
 ## 🧭 Il nucleo di `rocco.bot`
 
 - **Che cos'è**: il sito nuovo di Roccobot.me, il portfolio di Rocco, che sostituirà quello di
-  Squarespace. Il repo è nato il 2026-11-08 ed è ancora da costruire; le scelte sono nella mappa
+  Squarespace. Il repo è ancora da costruire; le scelte sono nella mappa
   `Bussola`, card [Bussola](https://trello.com/c/h34ovRyG) della lista `Roccobot.me` (`Rules.md`
   § '🧭 Che cos'è').
+- Prima di lavorare: `memory_context` con `project` = `rocco.bot`, poi la nota
+  `regole-di-progetto/rocco.bot/rules.md` di One AI Memory; `Rules.md` di questo repo ne elenca i
+  titoli.
 - **Ramo principale `main`**; le regole trasversali vivono nell'hub `Roccobot/roccobot.github.io`.
 - **La sessione titolare è `Roccobot`**, quella del marchio e del sito-portfolio (registro nel
   brief).
